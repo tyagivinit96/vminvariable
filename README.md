@@ -1,0 +1,2 @@
+# vminvariable
+practice purpose only
